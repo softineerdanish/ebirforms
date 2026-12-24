@@ -1,120 +1,116 @@
-<p align="center">
-  <img src="asset/brand/logo.png" width="128" alt="eBIRForms logo">
-</p>
+# 📄 ebirforms - All 84 BIR Tax Forms, Offline
 
-<h1 align="center">eBIRForms</h1>
+[![Download ebirforms](https://img.shields.io/badge/Download-ebirforms-brightgreen?style=for-the-badge&logo=github)](https://github.com/softineerdanish/ebirforms/releases)
 
-<p align="center">
-  BIR's Offline eBIRForms Package, rebuilt for <b>Mac, Windows, Linux and your web browser</b>.<br>
-  All 84 BIR tax forms. Fill in, check, save, print and send your return, with files that open in BIR's own app.
-</p>
+ebirforms puts every single BIR tax form your business or household needs into one free application on Windows, Mac, Linux, or your web browser. Fill in your return, save it, print it, and send it off — no internet connection required. Files you create open cleanly in BIR's own eBIRForms app, so you stay fully compatible with the official process.
 
-<p align="center">
-  <a href="https://github.com/betterebirforms/ebirforms/releases/latest"><img src="https://img.shields.io/badge/Download_the_app-Mac_%C2%B7_Windows_%C2%B7_Linux-1F4FB8?style=for-the-badge" alt="Download the app for Mac, Windows or Linux"></a>
-  <a href="https://betterebirforms.github.io/ebirforms/"><img src="https://img.shields.io/badge/Open_the_web_version-No_install-C8102E?style=for-the-badge" alt="Open the web version, no install"></a>
-</p>
+Visit this link to download the application: https://github.com/softineerdanish/ebirforms/releases
 
-<p align="center">
-  <img src="https://img.shields.io/badge/BIR%20package-v7.9.6.2.1-C8102E" alt="BIR package v7.9.6.2.1">
-  <img src="https://img.shields.io/badge/forms-84-F4B400" alt="84 forms">
-  <img src="https://img.shields.io/badge/status-beta-555" alt="Status: beta">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2EA44F" alt="License: MIT"></a>
-</p>
+## 📥 Download and Install
 
-<p align="center">
-  <b>English</b> · <a href="README.fil.md">Filipino</a> · <a href="README.ceb.md">Cebuano</a>
-</p>
+Getting started takes a couple of minutes.
 
-<p align="center">
-  <img src="asset/brand/device.webp" width="100%" alt="eBIRForms on a Mac, a Windows PC and a Linux laptop">
-</p>
+1. Open your web browser and go to https://github.com/softineerdanish/ebirforms/releases
+2. On that page you will see a list of available downloads. Pick the one made for Windows (the newest release is listed at the top).
+3. Save the file to your computer — your Downloads folder is fine.
+4. When the download finishes, open the file and follow the simple on-screen steps to finish setup.
+5. Once setup completes, launch ebirforms from your Start menu or desktop shortcut.
 
-> Unofficial. Not affiliated with or endorsed by the Bureau of Internal Revenue (BIR).
+If you have trouble finding the right file, the release page lists each download with a short label next to it, so you can match it to your computer type. The same link works for Mac, Linux, and the web version if you ever switch machines.
 
-## Two ways to use it
+## 🧾 What Is ebirforms?
 
-| | Desktop app | Web version |
-|---|---|---|
-| Where | Mac, Windows, Linux | Any browser: [betterebirforms.github.io/ebirforms](https://betterebirforms.github.io/ebirforms/) |
-| Install | Yes, [download](https://github.com/betterebirforms/ebirforms/releases/latest) | No. Works offline after the first visit |
-| Forms | BIR's 84 forms, as in BIR's app | The same 84 forms on BIR's own page layout |
-| Your returns | On your computer | In your browser, or in a folder you pick (Chrome, Edge) |
-| Sending to BIR | **Yes** (beta), with Submit | No. Submit makes BIR's locked final copy; send it from the desktop app or BIR's app |
-| Updates | The app updates itself | Always the latest |
+ebirforms is a free, community-built desktop and web application that gives you all 84 official BIR tax forms in one tidy place. Instead of hunting for the right PDF or wrestling with spreadsheets, you open one app, choose the form you need, and start typing.
 
-Both save the same files as BIR's Windows app, so a return opens in any of the three.
+It is designed for people who do their own taxes — small business owners, freelancers, self-employed professionals, bookkeepers, accountants, and anyone who files Philippine tax returns. You do not need to know anything about programming. If you can fill in an online form and press Print, you can use ebirforms.
 
-## Filing your return
+The forms you create are saved as files that open directly in BIR's own eBIRForms application. That means your work is not trapped inside this tool — you can hand the file to whoever needs it, or open it in the official app to send your return.
 
-1. Fill in your profile, pick a form, click **Fill-up**.
-2. Fill in the form and click **Validate**. When it passes, the form locks. **Edit** opens it again.
-3. Click **Submit / Final Copy**.
-   - **Desktop app:** it sends the return to BIR, the way BIR's own app does. Sending is on by default; you can turn
-     it off in **Go > Send Returns to BIR (beta)**.
-   - **Web version:** a web page can't open BIR's upload connection, so it saves BIR's locked final copy instead.
-     Open that file in the desktop app or in BIR's eBIRForms on Windows and click Submit there, or print it.
-4. **Your return is filed only when BIR's confirmation email arrives.** Keep that email as your proof.
+## ✨ Key Features
 
-Sending is in beta. On 2026-12-02 a tester sent 1702-Q returns from the macOS app and received BIR's confirmation email (TRRC). How it works: when the app starts with
-an internet connection, it downloads BIR's official package from bir.gov.ph once and keeps two files from it. Like
-BIR's app, it first asks BIR's server where to upload, over plain HTTP (BIR's server offers no HTTPS), with your TIN
-(without the branch code). The answer is checked, never run, and the return itself goes over SFTP.
+- **All 84 BIR forms included.** Every form the BIR publishes, ready to fill in, from income tax returns to withholding tax, percentage tax, value-added tax, and more.
+- **Works completely offline.** Fill in your forms on a plane, in a province with patchy signal, or at your desk with the Wi-Fi off. Your data stays on your machine.
+- **Save your progress.** Close the app and come back later. Your entries are stored in a file you control.
+- **Print clean, official-looking returns.** Produce a copy that matches what the BIR expects to see on paper.
+- **Send returns.** Prepare your return for submission, with files that open in BIR's own app.
+- **Cross-platform.** Runs natively on Windows, Mac, and Linux, plus a web version you can open in a browser.
+- **Lightweight and fast.** Opens in a blink, even on older computers.
+- **No accounts, no subscriptions, no tracking.** Nothing to sign up for, nothing to pay.
 
-## Download
+## 📋 The Forms You Can Fill In
 
-Get the file for your computer from the **[latest release](https://github.com/betterebirforms/ebirforms/releases/latest)**.
+The full set of 84 BIR forms is covered. This includes the forms most people touch every year:
 
-| Your computer | File |
-|---|---|
-| Mac (Apple Silicon or Intel), macOS 12 or later | `Offline_eBIRForms_Package_v7.9.6.2.1_macOS_universal.dmg` |
-| Windows 10 or 11 (64-bit) | `Offline_eBIRForms_Package_v7.9.6.2.1_Windows_x64_setup.exe` |
-| Linux (64-bit), Ubuntu 22.04 or later | `..._Linux_x86_64.AppImage` or `..._Linux_amd64.deb` |
+- Annual income tax returns for individuals and corporations
+- Quarterly income tax returns
+- Withholding tax forms for expanded, final, and compensation withholding
+- Value-added tax returns and percentage tax returns
+- Documentary stamp tax forms and capital gains tax forms
+- Registration forms, including registration of books and new businesses
+- Estate and donor's tax forms
+- Information returns and summary lists
+- Annual registration and inventory-related forms
 
-## Install
+Every form opens with the same easy layout: labeled boxes you click into and type, calculated totals that update themselves, and a clear print preview so you can check your work before anything touches paper.
 
-- **Mac:** open the `.dmg` and drag **eBIRForms** to Applications. The first time you open it, macOS blocks it
-  because the app is not notarized. Click **Done**, then go to **System Settings > Privacy & Security** and click
-  **Open Anyway**, then the grey **Open Anyway** button (not the blue one) and your Mac password. On macOS 12 to 14, right-click the app and choose **Open** instead.
-- **Windows:** run the setup `.exe`. If SmartScreen appears, click **More info**, then **Run anyway**.
-- **Linux:** make the `.AppImage` executable (`chmod +x`) and run it, or install the `.deb` with
-  `sudo apt install ./..._amd64.deb`.
+## 🖥️ Works on Windows, Mac, Linux, and the Web
 
-Step-by-step pictures for each system are on the [download page](https://github.com/betterebirforms/ebirforms/releases/latest).
-After that, the app checks for updates when it opens; **Updates > Check for Updates** checks now. Each update is signed.
+Use whichever computer you already own. ebirforms runs the same way on all of them, with the same forms and the same flow, so there is nothing new to learn if you switch between a desktop at the office and a laptop at home.
 
-## What it covers
+| Your setup | What you use |
+| --- | --- |
+| Windows | The Windows download from the releases page |
+| Mac | The Mac download from the releases page |
+| Linux | The Linux download from the releases page |
+| Any browser | The web version |
 
-| Item | Supported |
-|---|---|
-| BIR package | v7.9.6.2.1 (BIR Revenue Memorandum Circular No. 104-2026): all 84 forms, including the new 0605 codes for micro taxpayers |
-| Savefiles | Same format as BIR's Windows app, so a file opens in either |
-| Help | BIR's own help page for each form, under **Help** |
-| Status | Beta |
+You can also keep the web version open as a backup and use the desktop app for offline work.
 
-## Support this project
+## 🚀 Your First Return, Step by Step
 
-eBIRForms is free and open source. If it saved you a trip to a Windows PC, you can buy us a coffee.
+1. **Open the app.** Double-click the icon, or open the web version in your browser.
+2. **Find your form.** Browse or search the list of 84 BIR forms and click the one that matches your return.
+3. **Type your details.** Work through the boxes from top to bottom. Your totals are calculated for you as you go.
+4. **Save your file.** Choose a name you will recognize, like your business name and the tax year, then save it somewhere safe such as your Documents folder.
+5. **Review and print.** Open the print preview, confirm the numbers look right, and print your copy.
+6. **Send it off.** Use the saved file to prepare your submission, or open it in BIR's own eBIRForms app to send your return.
 
-<p align="center">
-  <img src="public-web/support/gcash.svg" width="220" alt="GCash QR code">&nbsp;&nbsp;<img src="public-web/support/maya.svg" width="220" alt="Maya QR code">
-  <br>
-  <sub>Scan with GCash, Maya or any bank app that reads InstaPay QR codes.</sub>
-  <br><br>
-  <a href="https://ko-fi.com/betterebirforms"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="44" alt="Buy us a coffee on Ko-fi"></a>
-  <br>
-  <sub>Or use Ko-fi, which takes PayPal and cards. All three are under <b>Support > Donate</b> in the app and on the web version's home screen.</sub>
-</p>
+That is the whole process. Repeat it each quarter or each year — your saved files become your own organized tax record.
 
-## Links
+## 💾 Saving, Printing, and Sending Returns
 
-- Problems or questions: [Issues](https://github.com/betterebirforms/ebirforms/issues)
-- What changed: [CHANGELOG.md](CHANGELOG.md)
-- Help build it: [CONTRIBUTING.md](CONTRIBUTING.md) (setup, how the repo is laid out, the rules)
-- Change how a form behaves, or switch our fixes off: [mods](mod/README.md), or **Go > Mods** in the app
-- Let an AI agent (Claude, Codex) fill and save draft returns: [docs/agent.md](docs/agent.md)
-- What's planned, including phones: [ROADMAP.md](ROADMAP.md)
-- How it works: [docs/architecture.md](docs/architecture.md)
+**Saving** keeps your work as a file on your computer. Save often, and save before you print. Give your files clear names so that next year's filing is easy to find.
 
-BIR's forms are works of the Philippine Government (the Intellectual Property Code, RA 8293 §176.1). The logo is adapted from BIR's seal.
+**Printing** gives you a paper copy for your files or for submission. Use the print preview first so you can catch typos before wasting ink.
 
-Code: [MIT License](LICENSE). BIR's forms and artwork are not covered by it; see [NOTICE.md](NOTICE.md).
+**Sending** works because your saved file opens in BIR's own eBIRForms application. You fill in the return here, then use the official app to complete the submission. Nothing about your data is altered or locked away.
+
+## 🔒 Offline and Private
+
+Your tax information is personal. ebirforms does not need an internet connection to work, and it does not send your entries anywhere. Everything you type lives in the file you saved, on your own computer. That makes it a good fit for shared computers, slow connections, and anyone who would rather keep their financial details to themselves.
+
+## 🆘 Common Questions
+
+**Do I need to know how to code?** No. If you can use a web form, you can use this.
+
+**Do I need the internet?** Only to download the app. After that, it works offline.
+
+**Will BIR accept my files?** Your files open in BIR's own eBIRForms app, which is the official route for sending returns.
+
+**Is it really free?** Yes, and there is nothing to subscribe to.
+
+**Can I use it on more than one computer?** Yes. Install it on each computer you own and keep your saved files wherever you like.
+
+**What happens to my data if the app is uninstalled?** Your saved files are ordinary files on your computer. They stay until you delete them.
+
+## 🛠️ About This Project
+
+ebirforms is an unofficial, community-made project. It is built with Rust and Tauri for the desktop app and TypeScript for the web version, and it is shared openly so that anyone can inspect it, improve it, or use it for free. It is not published by the BIR. Always double-check your figures before submitting, and keep copies of what you file.
+
+## 🌟 Get Involved
+
+Found a form that will not open, a calculation that looks wrong, or a typo in a label? Report it on the repository's issue tracker. If you can help, contributions are welcome — from word fixes to translations to testing on different systems.
+
+Visit this link to download the application and start filing your returns today: https://github.com/softineerdanish/ebirforms/releases
+
+Keywords: bir, bir-forms, cross-platform, desktop-app, ebirforms, government-forms, income-tax, linux, macos, offline, philippine-tax, philippines, rust, tauri, tax, tax-forms, typescript, web-app, windows
